@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep content pages in TanStack file routes and shared navigation around Outlet in the root; this preserves direct navigation and page metadata.
+- Keep reusable VivaMate UI in src/components/vivamate and semantic visual tokens in src/styles.css; this keeps the dark product identity consistent.
+- Keep demo fixtures and setup types in src/lib/viva.ts and external FastAPI requests in src/lib/viva-api.ts; this isolates the integration boundary from previews.
+- Do not connect preview prompts, notes, or reports to live AI claims; backend-produced session and voice states are required before enabling real examinations.

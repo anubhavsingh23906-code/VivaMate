@@ -1,0 +1,6 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { Plug, ShieldCheck, AudioLines } from 'lucide-react';
+import { PageHeading, Panel, DemoNotice } from '@/components/vivamate/shared';
+import { routeHead } from '@/lib/viva';
+export const Route = createFileRoute('/settings')({ head: () => routeHead('Settings', 'View the VivaMate workspace connection and voice integration status.'), component: Settings });
+function Settings() { return <><PageHeading title="Your workspace settings" subtitle="A clear view of what’s connected — and what comes next."/><DemoNotice/><Panel className="settings-panel"><h2><Plug size={20}/>FastAPI connection</h2><span className="difficulty advanced">Not connected</span><p>This workspace currently displays sample data. A real FastAPI backend URL and its endpoint contract are needed to enable examinations and save sessions.</p><h2><AudioLines size={20}/>Gradium voice</h2><span className="difficulty advanced">Not connected</span><p>Microphone capture, speech recognition, and examiner audio are disabled until the voice service is connected through FastAPI.</p><h2><ShieldCheck size={20}/>Your privacy matters</h2><p>No microphone recordings are collected in this preview. Private provider keys must stay on the backend, never in the browser.</p></Panel></>; }
