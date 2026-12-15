@@ -42,9 +42,7 @@ The goal is simple:
   <img src="docs/images/vivamate-dashboard.png" width="90%" alt="VivaMate Dashboard Screenshot"/>
 </p>
 
-<p align="center">
-  <em>Replace this image with a screenshot of your actual VivaMate dashboard.</em>
-</p>
+
 
 ### Inside VivaMate
 
