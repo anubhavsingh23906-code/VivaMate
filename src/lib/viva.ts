@@ -1,4 +1,13 @@
-export const subjects = ['Machine Learning', 'Data Structures & Algorithms', 'Operating Systems', 'DBMS', 'Computer Networks', 'Artificial Intelligence'] as const;
+export const subjects = [
+  'Data Structures and Algorithms',
+  'Operating Systems',
+  'DBMS',
+  'Computer Networks',
+  'Computer Organization and Architecture',
+  'Machine Learning',
+  'Python Programming',
+  'C++ Programming',
+] as const;
 export type Subject = typeof subjects[number];
 export type VivaSetup = { subject: Subject; difficulty: 'Beginner' | 'Intermediate' | 'Advanced'; duration: 5 | 10 | 15 };
 export const defaultSetup: VivaSetup = { subject: 'Machine Learning', difficulty: 'Intermediate', duration: 10 };

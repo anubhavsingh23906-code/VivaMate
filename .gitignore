@@ -15,6 +15,11 @@ dist-ssr
 .tanstack/**
 .nitro
 *.local
+.env
+backend/.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
 
 # Wrangler / Cloudflare
 .wrangler/
