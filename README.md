@@ -54,9 +54,6 @@ The goal is simple:
 | 🎙️ Live Viva Room | `docs/images/viva-room.png` |
 | 📊 Performance Report | `docs/images/results.png` |
 
-<p align="center">
-  <em>Add screenshots to docs/images/ using the filenames above.</em>
-</p>
 
 ---
 
